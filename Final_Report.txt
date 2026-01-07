@@ -1,0 +1,39 @@
+
+FINAL PROJECT REPORT
+====================
+
+Project Title:
+Simple Majority Consensus Simulation
+
+Student Name:
+Som Dutt Sharma
+
+Degree:
+B.Tech (Computer Science)
+
+Objective:
+----------
+The objective of this project is to understand the basic concept of distributed consensus.
+Consensus means all nodes in a distributed system agree on a single value.
+
+Concept Used:
+-------------
+Majority Voting:
+Each node votes for a value. The value with the maximum votes becomes the final decision.
+
+Implementation:
+----------------
+1. A Node class is created.
+2. Each node votes for a proposed value.
+3. Votes are counted using a dictionary.
+4. The value with the highest count is selected as consensus.
+
+Testing:
+--------
+A simple test program checks whether the output matches the expected result.
+No external testing libraries are used.
+
+Conclusion:
+-----------
+This project helps beginners understand how consensus works in distributed systems
+using simple Python logic.
