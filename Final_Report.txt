@@ -5,7 +5,7 @@ FINAL PROJECT REPORT
 Project Title:
 Simple Majority Consensus Simulation
 
-Student Name:
+Name:
 Som Dutt Sharma
 
 Degree:
